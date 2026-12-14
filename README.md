@@ -26,7 +26,7 @@ Hammerspoon은 macOS를 Lua 스크립트로 자동화할 수 있게 해주는 �
 ## 이 저장소에서 문서를 어디서 보나?
 
 - 사용자/기여자 관점 안내: `README.md` (이 문서)
-- 에이전트 작업 규칙: `AGENTS.md`
+- 에이전트 작업 규칙: [AGENTS.md](./AGENTS.md)
 - Claude용 경로: `CLAUDE.md` -> `AGENTS.md` (심볼릭 링크)
 
 ## 현재 저장소 구조
@@ -65,7 +65,7 @@ brew install lua
 lua -v  # 설치 확인
 ```
 
-설치 후에는 `lua -e "assert(loadfile('init.lua'))"`와 `lua tests/*.lua`를 통해 바로 구문/단위 테스트를 실행할 수 있습니다.
+설치 후에는 [실행/검증 메모](#실행검증-메모)의 명령을 저장소 루트에서 각각 실행합니다. `lua tests/*.lua`로 한 번에 실행하면 Lua가 첫 번째 파일만 실행하고 나머지 파일명은 인자로 전달합니다.
 
 ## SizeUp 스타일 단축키 안내
 
